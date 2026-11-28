@@ -1,0 +1,11 @@
+[project]
+name = "inspire-public-api-example"
+version = "1.0.0"
+description = "A small console program that signs in with an INSPIRE API key and calls the INSPIRE public REST API."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/FulfillmentWMS/public-api-example-python"
